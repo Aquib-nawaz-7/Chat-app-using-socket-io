@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Let's Chat</title>
+    <script defer src="/socket.io/socket.io.js"></script>
+    <script defer src="client.js"></script>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <nav>
+        <img class="logo" src="./logo.png" alt="Chat App Logo">
+        <h1>Let's Chat</h1>
+    </nav>
+    <div class="message" id="messageContainer">
+        <!-- Messages will be dynamically added here -->
+    </div>
+    <div class="message_section">
+        <form action="#" id="form">
+            <input type="text" name="msg" id="msg" placeholder="Type your message..." autocomplete="off">
+            <button type="submit" id="btn">Send</button>
+        </form>
+    </div>
+</body>
+</html>
